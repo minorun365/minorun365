@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/minorun365/minorun-blog-skill">技術ブログ作成スキル</a></h3>
+      <h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/minorun365/minorun365/main/assets/cards/small/minorun-blog-skill.png" width="46" height="44"><img align="right" width="117" src="./assets/cards/minorun-blog-skill.png" alt=""></picture><a href="https://github.com/minorun365/minorun-blog-skill">技術ブログ作成スキル</a></h3>
       <p>技術ブログを書くときの、構成・文章・図の型。AI臭い語や段落の量を測る検査スクリプトつき。</p>
       <p><img src="https://img.shields.io/github/stars/minorun365/minorun-blog-skill?style=flat&logo=github&logoColor=white&label=&color=0891b2&labelColor=0369a1" alt="スター数"><br><br></p>
     </td>
@@ -57,7 +57,11 @@
       <p>AWSでAIエージェントのWebアプリを作るときに、公式どおりでも詰まる所をまとめたスキル集。AgentCore・Strands Agents・CDKに対応。</p>
       <p><img src="https://img.shields.io/github/stars/minorun365/agent-builder-skills?style=flat&logo=github&logoColor=white&label=&color=0891b2&labelColor=0369a1" alt="スター数"><br><br></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/minorun365/minorun365/main/assets/cards/small/agentcore-push.png" width="44" height="44"><img align="right" width="117" src="./assets/cards/agentcore-push.png" alt=""></picture><a href="https://github.com/minorun365/agentcore-push">agentcore-push</a></h3>
+      <p>Strands Agentsのファイル1つを、コマンド1行でBedrock AgentCore Runtimeへ送るCLI。</p>
+      <p><img src="https://img.shields.io/github/stars/minorun365/agentcore-push?style=flat&logo=github&logoColor=white&label=&color=0891b2&labelColor=0369a1" alt="スター数"><br><br></p>
+    </td>
   </tr>
 </table>
 
