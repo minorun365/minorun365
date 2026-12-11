@@ -8,6 +8,7 @@
   <a href="https://x.com/minorun365"><img src="https://img.shields.io/badge/X-0891b2?style=flat&logo=x&logoColor=white" alt="X"></a>
   <a href="https://qiita.com/minorun365"><img src="https://img.shields.io/badge/Qiita-0891b2?style=flat&logo=qiita&logoColor=white" alt="Qiita"></a>
   <a href="https://speakerdeck.com/minorun365"><img src="https://img.shields.io/badge/Speaker_Deck-0891b2?style=flat&logo=speakerdeck&logoColor=white" alt="Speaker Deck"></a>
+  <a href="https://github.com/minorun365?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/minorun365?affiliations=OWNER&style=flat&logo=github&logoColor=white&label=Total%20Stars&color=0891b2&labelColor=0369a1" alt="Total Stars"></a>
 </p>
 
 </div>
