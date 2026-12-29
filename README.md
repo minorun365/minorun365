@@ -19,7 +19,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/minorun365/minorun365/main/assets/cards/small/minorun-marp-skill.png" width="50" height="44"><img align="right" width="117" src="./assets/cards/minorun-marp-skill.png" alt=""></picture><a href="https://github.com/minorun365/minorun-marp-skill">登壇スライド作成スキル</a></h3>
-      <p>Marpで登壇スライドを作るときの、ストーリー・図・余白の型。黒地のテーマと、書き出したPDFを実測する検査ツールつき。</p>
+      <p>Marpで登壇スライドを作るときの、ストーリー・図・余白の型。淡いターコイズのテーマと、書き出したPDFを実測する検査ツールつき。</p>
       <p><img src="https://img.shields.io/github/stars/minorun365/minorun-marp-skill?style=flat&logo=github&logoColor=white&label=&color=0891b2&labelColor=0369a1" alt="スター数"><br><br></p>
     </td>
     <td width="50%" valign="top">
