@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-v6.png" alt="みのるん（Minoru Onda）@minorun365" width="100%">
+<img src="./assets/banner-v7.png" alt="みのるん（Minoru Onda）@minorun365" width="100%">
 
 <p>
   <br>
